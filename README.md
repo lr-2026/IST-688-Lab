@@ -1,19 +1,48 @@
-# 📄 Document question answering template
+# IST 688: Building Human-Centered AI Applications
 
-A simple Streamlit app that answers questions about an uploaded document via OpenAI's GPT-3.5.
+Labs and homework for **IST 688** at Syracuse University, built as one Streamlit multipage app. The menu on the left has two sections, **Labs** and **Homework**.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://document-question-answering-template.streamlit.app/)
+Author: Lulu Massasi
 
-### How to run it on your own machine
+## What is in it
 
-1. Install the requirements
+| Section | Pages | Topic |
+|---|---|---|
+| Labs | Lab 1 to Lab 11 (`Labs/`) | Document Q&A with LLMs, chatbots, PDF retrieval with ChromaDB, LangChain, reranking (SciFact), multimodal, long-term memory, multi-agent |
+| Homework | HW1 to HW5, HW7 (`HW/`) | Document Q&A, multi-model chat, syllabus and club-page retrieval, news search with ChromaDB |
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+There is no HW6 page in this repo.
 
-2. Run the app
+## Folder map
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```
+streamlit_app.py      the app: navigation for Labs and Homework
+Labs/                 Lab1.py ... Lab11.py, LabMultimodal.py
+HW/                   HW1.py ... HW5.py, HW7.py
+Lab-04-Data/          syllabus PDFs used by Lab 4
+Lab-07-Data/          SciFact data used by Lab 8
+ChromaDB_for_Lab/     saved vector store for Lab 4
+HW-04-Data/           saved club web pages used by HW4 and HW5
+ChromaDB_for_HW5/     saved vector store for HW5
+Chroma_for_HW7/       news.csv used by HW7
+requirements.txt
+```
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+The pages call LLM providers (OpenAI, Anthropic, Google), so you need your own API keys. Put them in `.streamlit/secrets.toml` (already git-ignored), for example:
+
+```toml
+OPENAI_API_KEY = "your key here"
+```
+
+Never commit keys to GitHub.
+
+## History
+
+This repo now holds the course work that used to be in `IST-688hwork`, `Homework-7`, `IST-688-Homework`, `document-qa` and `document-qa-1`. Those repos are older copies and can be archived.

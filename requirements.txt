@@ -1,13 +1,17 @@
 streamlit
 openai
+anthropic
+google-genai
 chromadb
 pysqlite3-binary
 pyPDF2
-protobuf ==3.20
+pypdf
+beautifulsoup4
+protobuf==3.20
 langchain
 langchain-openai
 requests
 sentence-transformers
 numpy
+pandas
 openai-agents
-   
