@@ -8,8 +8,8 @@ Author: Lulu Massasi
 
 | Section | Pages | Topic |
 |---|---|---|
-| Labs | Lab 1 to Lab 11 (`Labs/`) | Document Q&A with LLMs, chatbots, PDF retrieval with ChromaDB, LangChain, reranking (SciFact), multimodal, long-term memory, multi-agent |
-| Homework | HW1 to HW5, HW7 (`HW/`) | Document Q&A, multi-model chat, syllabus and club-page retrieval, news search with ChromaDB |
+| Labs | Lab 1 to Lab 11 (`Labs/`) | Document Q&A, chatbots, a What to Wear bot, PDF retrieval with ChromaDB, LangChain, reranking (SciFact), multimodal, long-term memory, multi-agent |
+| Homework | HW1 to HW5, HW7 (`HW/`) | HW1 document Q&A, HW2 URL summarisation, HW3 URL discussion chatbot, HW4 and HW5 Syracuse student organization chatbot, HW7 news reporting chatbot |
 
 There is no HW6 page in this repo.
 
@@ -22,7 +22,7 @@ HW/                   HW1.py ... HW5.py, HW7.py
 Lab-04-Data/          syllabus PDFs used by Lab 4
 Lab-07-Data/          SciFact data used by Lab 8
 ChromaDB_for_Lab/     saved vector store for Lab 4
-HW-04-Data/           saved club web pages used by HW4 and HW5
+HW-04-Data/           saved student organization web pages used by HW4 and HW5
 ChromaDB_for_HW5/     saved vector store for HW5
 Chroma_for_HW7/       news.csv used by HW7
 requirements.txt
